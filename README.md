@@ -2,7 +2,7 @@
 
 <img src="./og-image.png" alt="月抛模拟器 · Midnight Gamble" width="840" />
 
-<h1>月抛模拟器 · Midnight Gamble</h1>
+<h1>月抛模拟器 2.1 · Midnight Gamble 2.1</h1>
 
 <p>
   <strong>二十八夜暗房心动博弈 × 真实传染病窗口期生存策略游戏</strong><br/>
@@ -10,7 +10,7 @@
 </p>
 
 <p>
-  <a href="https://byakko-the-kat.github.io/midnight-gamble/">
+  <a href="https://midnight-gamble.hukr0905.workers.dev/">
     <img src="https://img.shields.io/badge/%E2%96%B6%20Play%20Now-GitHub%20Pages-e11d48?style=for-the-badge" alt="Play Now on GitHub Pages" />
   </a>
   <img src="https://img.shields.io/badge/28_Nights-Survival_Roguelike-10b981?style=for-the-badge" alt="28 Nights Survival Roguelike" />
@@ -32,7 +32,9 @@
 - 一边压住不断攀升的 **欲望指数（Urge）**（飙升至 80%+ 会引发视野模糊与线索盲化，100% 强制熔断），一边控制 **焦虑指数（Anxiety）**，避免被恐惧吞噬；
 - 凭借 **聊天套话**、**细致观察**、**强光开灯**、**七联快检试纸** 与 **72 小时黄金 PEP 阻断窗口**，在信息不完全的暗房博弈中全身而退，走完第 28 夜的终局体检。
 
-🎮 **在线立即试玩 / Play Live**: **https://byakko-the-kat.github.io/midnight-gamble/**
+🎮 **2.1 在线试玩 / Play 2.1**: **https://midnight-gamble.hukr0905.workers.dev/**
+
+原版试玩 / Original: **https://byakko-the-kat.github.io/midnight-gamble/**
 
 ---
 
