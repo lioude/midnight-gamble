@@ -1,379 +1,115 @@
-// Localized outcome variants shared by the supported pairings of each action.
-export const encounterCopy = {
-  handjob: ["quiet",
-    ["你换了个舒服的坐姿，{p}跟着挪近，慢下来等你给出下一次回应。", "You shifted into a more comfortable seat. {Sub} moved closer and slowed down to follow your lead."],
-    ["床单被你攥皱。{p}留意到，声音也放轻了，问你要不要停一会儿。", "You bunched the sheet in your hand. {Sub} noticed and quietly asked whether you wanted a pause."],
-    ["你们为了该快一点还是慢一点笑出了声，最后干脆让你用手势来决定。", "You both laughed over whether to go faster or slower and settled on letting you signal the pace."],
-    ["等手掌松开，{p}把皱在你身侧的床单铺平，陪你坐到呼吸慢下来。", "When {sub} let go, {sub} smoothed the sheet beside you and stayed until your breathing slowed."]
+// Shared scenes also fit pairings in which the player takes the other role.
+export const encounterStories = {
+  kissing: [
+    ["你们同时偏头，鼻尖碰了一下。对方笑了，你耳根一热，刚想退，衣领就被轻轻扯住了。你顺势吻回去，起初还能感觉到对方嘴角弯着。等这个吻深了些，那点笑意慢慢散了，对方攥着你衣领的手也松开，贴到了你颈侧。掌心底下，你的脉搏一下比一下快。对方先偏过脸换气，额头还抵着你，笑起来有些喘：“我还以为就我一个人紧张。”你本来想说刚才只是撞疼了，可对方的手还贴在那里，你自己都觉得这话没人会信。你握住那只手，又亲了上去。", "You both tilted your heads and bumped noses. {Sub} laughed. Your ears burned, and you were about to pull away when you felt a gentle tug at your collar. You kissed {obj} back. At first you could still feel the curve of a smile. As the kiss deepened, the smile softened and the hand on your collar came to rest against your neck. Your pulse quickened under that palm. {Sub} turned aside for air, forehead still against yours. “Thought I was the only one who was nervous,” came the breathless laugh. You nearly blamed it on your sore nose, but with that hand still there, even you wouldn't have believed it. You took the hand in yours and leaned in for another kiss."]
   ],
-  fingering: ["quiet",
-    ["{p}碰到你没料到的位置，你缩了一下。{p}停下来，等你亲口说可以再试。", "{Sub} touched a spot you weren’t expecting. When you flinched, {sub} stopped and waited for you to say whether to try again."],
-    ["你扶住{p}的手腕，带着那只手换了个方向。两个人一下找到了更合适的节奏。", "You took {pos} wrist and guided the hand a little differently. The rhythm came easier after that."],
-    ["你说手有点凉。{p}把掌心搓热，再把手放回你身边，让你先靠过去。", "You mentioned how cold {pos} hands felt. {Sub} warmed them, then let you be the one to move closer."],
-    ["停下来以后，{p}发现你还抓着那只手，便翻过掌心回握了一下。", "After you stopped, {sub} noticed you were still holding that hand and turned it over to squeeze yours."]
+  frottage: [
+    ["他把腿挤进你两膝之间，刚勃起的阴茎贴上你的，两个人同时往后缩了一下，又几乎同时贴回来。你原本扶着他的腰，渐渐能从掌心觉出他什么时候想往前送。到后来你故意慢了半拍，他果然急得往你手里一顶。那一下正好把你也磨到了头。你们先后射在彼此小腹上，他低头看看，拿额头抵着你的肩笑：“最后一下你是故意的。”", "He slipped a thigh between your knees. Your hard cocks touched and you both flinched, then leaned back in almost at once. Holding his waist, you began to feel the instant before each thrust. You held back half a beat on purpose. Sure enough, he pushed impatiently into your hands. That extra stroke brought you off too. You came across each other's bellies in quick succession. Looking down, he laughed into your shoulder. “That last one was deliberate.”"],
+    ["他靠在床头让你坐到腿上，两根勃起的阴茎叠在小腹之间。你往上蹭时他偏偏往下迎，头几次总错开半寸。他笑着把手放到你尾椎上，让你跟着掌心的起落来。贴实的那一下，你们谁也没再笑。他先在你腹上射出来，你借着那点温热湿滑又磨了几回，也软软地靠进他怀里。", "He leaned back and drew you into his lap, both hard cocks caught between your bellies. You slid up as he moved down, missing by half an inch each time. Laughing, he put a palm against your tailbone and let you follow its rise and fall. When you finally met flush, the laughter stopped. He came across your belly first. A few more strokes in that warm slickness and you slumped, spent, into his arms."]
   ],
-  toys: ["playful",
-    ["开关响了一声，比你们想象中还吵。两个人对视笑了，换了个安静些的档位。", "The switch clicked, louder than either of you expected. You exchanged a grin and chose a quieter setting."],
-    ["{p}把开关递给你，等你自己找到舒服的节奏，再顺着你的动作靠过来。", "{Sub} gave you the controls and waited for you to find a comfortable rhythm before moving closer."],
-    ["你一抬手，{p}就关掉了玩具，问清你的意思以后才重新拿起来。", "The moment you lifted a hand, {sub} switched it off and checked what you meant before picking it up again."],
-    ["嗡鸣停下的那一刻，房间忽然静得能听见窗外红绿灯的提示音。你们谁也没急着说话。", "When the hum stopped, you could hear the crossing signal outside. Neither of you rushed to speak."]
+  tribadism: [
+    ["她侧躺着把你的腿搭上腰。头几下只磨着大腿内侧，你们忙得很，谁也没真舒服到哪儿。她索性托住你的膝弯，往上挪了一点，两片湿热的外阴终于贴实。你刚想告诉她这个角度好，她的脚背已经沿着你的小腿绷直了。你放慢动作让她多蹭一会儿，她却搂着你的腰把你也带进同一个节拍。等到两个人接连颤过去，她才舍得把你的腿放回床上。", "On her side, she drew your leg across her hip. At first all you managed was a lot of busy rubbing against each other's thighs. She lifted the bend of your knee a little higher, bringing your wet vulvas flush together. Before you could say you liked the angle, you felt her foot point against your calf. You slowed to let her linger there. She drew your waist in and brought you into rhythm with her. Only after you both came, one after the other, did she lower your leg to the bed."],
+    ["她仰面躺着，让你扶住她一条腿慢慢跨过去。你起先顾着别压疼她，腰一直悬着，湿润的阴唇每次都只是擦过。她受不了这种似有似无，伸手在你臀上按了一把。这回两人的阴蒂结结实实碰到一起，你膝头一软，倒真的把分量交给她了。她笑着接住你，等你们一下一下磨过那阵高潮，才松开环在你臀后的手。", "She lay back while you held one of her legs and climbed over it. Afraid of weighing too heavily on her, you hovered, your wet labia barely brushing hers. She lost patience with the near misses and pressed a palm to your backside. This time your clits met firmly. Your knees softened and you gave her your weight for real. She took it with a smile, holding you there until you'd rubbed your way through the climax together."]
   ],
-  titjob: ["quiet",
-    ["枕头垫得不太对，你们停下来重新摆好。找到舒服的位置后，整个过程松弛了许多。", "The pillow was at the wrong angle, so you stopped to rearrange it. Everything felt easier once you got comfortable."],
-    ["你伸手扶了一下{p}，{p}顺势停下来问你还好吗。确认过后，你们才继续。", "You reached to steady {obj}. {Sub} paused to ask how you were doing before you continued."],
-    ["灯照得有点晃眼。你把台灯转开一些，两个人终于能放松下来对视。", "The lamp was a little harsh. You turned it away, and both of you relaxed enough to meet each other’s eyes."],
-    ["结束后，{p}先给你腾出一点位置。你们靠在床头喘匀了气，没急着接下一句话。", "Afterwards, {sub} made room for you. You caught your breath side by side without rushing to fill the quiet."]
+  toys: [
+    ["你们试到断续那一档，小玩具贴着最敏感的地方震两下便歇。头一回安静下来，握开关的手还想重新调，另一只手却赶紧按住它：“等一下，余劲儿还在。”果然，下一阵还没响，大腿内侧已经细细发颤。你们谁也没再换档，任它时轻时重地磨到高潮。关掉以后，两个人手心里还像有一点嗡声，一碰面就知道对方也感觉到了。", "You found a setting that sent two pulses through the most sensitive spot, then paused. The first time it fell silent, one hand went to adjust the switch. The other caught it. “Wait. I can still feel it.” A fine tremor had already started along the inner thighs before the next pulse arrived. You left the setting alone and let those alternating waves build to a climax. Even with the toy off there was a ghost of the buzz in both your palms. One look told you the other felt it too."]
   ],
-  footjob: ["playful",
-    ["你伸手托了一下{p}的脚踝。找对角度以后，{p}自己也笑了，说刚才姿势有够别扭。", "You supported {pos} ankle. Once you found a better angle, {sub} laughed at how awkward the first try had been."],
-    ["脚趾擦到你怕痒的地方，你一下躲开。{p}停住等你笑完，才问还想不想继续。", "A toe brushed a ticklish spot and you pulled away. {Sub} waited for you to finish laughing before asking if you wanted to continue."],
-    ["{p}把脚收回去转了转脚踝。你们顺手换了个坐法，两个人都松了一口气。", "{Sub} drew back and rolled an ankle. You shifted how you were sitting, and both of you breathed a little easier."]
+  titjob: [
+    ["刚抹过润滑，阴茎在乳房间滑得太快，头一下便脱了出来，你们看着彼此笑得重新对了两次才准。再合拢时力气轻了些，每次只让龟头从乳沟上方露出一点。呼吸急起来，胸口也跟着一起一伏，原先刻意拿捏的快慢反倒乱得恰好。最后精液落在锁骨下，你们低头看见那点狼狈，刚憋回去的笑这才一起冒出来。", "With fresh lube the cock slid too easily between the breasts and slipped out on the first pass. You were both laughing so hard it took two tries to line up again. A gentler squeeze kept it in place, just the head peeking out with each stroke. As breathing quickened, the rise and fall of the chest threw off the carefully chosen pace in exactly the right way. Semen landed just below the collarbone. At the sight, the laughter you'd both been stifling finally broke loose."]
   ],
-  cunnilingus_dam: ["steady",
-    ["阻隔膜一开始皱在边上。{p}把它理平，抬眼等你确认以后才继续。", "The corner of the barrier had folded over. {Sub} smoothed it out and waited for you to confirm before going on."],
-    ["你示意慢一点，{p}把节奏放轻。中间留出的几次停顿，反而让你们更自在。", "You signaled for a slower pace. {Sub} eased up, and the little pauses made it easier to stay comfortable."],
-    ["你碰了碰{p}的肩，{p}便停了下来。隔了好几秒，你们才相视一笑。", "You touched {pos} shoulder and {sub} stopped. It took a few seconds before you both looked up and smiled."],
-    ["结束后，{p}把用过的东西收拾好，回来坐到你身边，给你留了一杯水。", "Afterwards, {sub} tidied up and came back to sit beside you with a glass of water."]
+  cunnilingus_dam: [
+    ["你们各捏住口交膜的一角，冰凉的薄膜刚贴上腿心，膝盖就往里并了一下。等舌尖隔着它开始打圈，最先暖起来的是阴蒂上那一小块。原本还在小声问轻重，后来膜边只要往回一扯，含着的那一口就知道该留在哪里。高潮来时，捏着薄膜的两只手一只猛地收紧，另一只稳稳替它扶住。等腿不再颤，才一起揭开那层已经暖透的膜。", "You each held a corner of the dental dam. The cool film against bare skin made the knees draw together. As a tongue began circling through it, the first patch to warm was the one over the clitoris. Early questions about pressure soon became unnecessary. A tug at the edge said exactly where the mouth should linger. At the climax one hand clenched and the other steadied the film. Only when the legs stopped trembling did you lift the thoroughly warmed dam away together."]
   ],
-  blowjob_condom: ["steady",
-    ["刚开始有点急，你用手势示意放慢。{p}照着那个节奏来，两个人都轻松了些。", "Things started a little fast. You signaled to slow down, and {sub} followed. You both felt more at ease."],
-    ["中途停下来换气时，{p}抬头看你。你点点头，{p}才把注意力放回刚才的事上。", "When you stopped for a breath, {sub} looked up and only picked up again after you nodded."],
-    ["动作结束后，{p}拿纸巾前先问你要不要水。你点头的时候，才发现嗓子有点哑。", "When it was over, {sub} offered water before reaching for a tissue. You only noticed how hoarse you were when you answered."],
-    ["{p}把刚才拆开的包装拨到一边。你们靠着坐了一会儿，把灯调暗了些。", "{Sub} moved the opened wrapper aside. You sat together for a while and dimmed the lights."]
+  blowjob_condom: [
+    ["草莓味的套一拆开，你们先被那股甜味逗笑了。真正含住时，笑意却变成了隔着乳胶也感觉得到的轻颤。舌尖在龟头下缘绕过一圈，搭着肩膀的手不由收紧。察觉那一下，就在那里又慢慢含吮了一回。这次连那半句玩笑都断了，只剩套内一阵接一阵的跳动。等你们凑近接吻，那点草莓味还在，两个人倒是谁也没嫌甜。", "The strawberry scent made you laugh as soon as the condom came out. Once lips closed around it the laugh became a tremor you could feel even through the latex. A tongue circled the underside of the head and the hand resting on a shoulder tightened. That squeeze earned the same spot another slow suck. The half-finished joke broke off. Only the pulses inside the condom continued. When you leaned in for a kiss the strawberry taste was still there, but neither of you complained about the sweetness."]
   ],
-  mutual_oral_mm: ["paired",
-    ["你们一开始都顾着对方，反而同时停了下来。对视一笑以后，才找回彼此的节奏。", "You were both so focused on the other person that you stopped at the same time. A shared grin helped you find your rhythm again."],
-    ["一条胳膊很快压麻了。你们换了个姿势，肩膀放松以后，动作也自然了许多。", "An arm went numb under the weight. You changed positions, relaxed your shoulders, and found things easier after that."],
-    ["你们各自喘匀了气才松开手。散在床边的靠枕没人去捡，{p}先把水放到了你够得着的地方。", "You both waited until your breathing settled before letting go. The cushions stayed on the floor while {sub} put water within reach."]
+  strapon_condom: [
+    ["她把套一路滚到硅胶棒的底端，扶着你的腰慢慢送进去。束带在她身侧扭了一截，每往前一点，她眉头就皱一下。你伸手替她理平，她长出一口气，这才敢让胯骨贴实你。你喜欢那个深度，便用膝弯把她留在那里。她只做很小的起伏，直到你在她怀里颤得再也扣不住。她没有急着抽身，等你的腿自己滑下来，才亲了亲你刚才扶过带扣的手。", "She rolled the condom down to the base of the silicone shaft and eased it inside you, a hand at your waist. A twist in the harness made her wince each time she moved. You reached over and straightened it. With a relieved exhale she settled her hips against yours. You liked that depth and hooked a knee to hold her there. She kept her movements small until you trembled too hard to hold on. She waited for your leg to slip free before easing back and kissing the hand that had fixed her buckle."]
   ],
-  scissoring_raw_ff: ["paired",
-    ["你们试了试另一个角度，才发现不用那么用力也能贴得很近。{p}把手递给你，慢慢找回节奏。", "You tried a different angle and found you could stay close without trying so hard. {Sub} offered a hand as you settled into the rhythm."],
-    ["{p}轻声说腿有点酸。你们停一下，把压在下面的毯子抽平，再靠到一起。", "{Sub} quietly said a leg was getting sore. You paused to straighten the blanket before settling close again."],
-    ["你们同时停下来，额头差点撞在一起。{p}靠着你笑，床边的钟已经跳过了整点。", "You stopped together and nearly bumped foreheads. {Sub} leaned against you laughing as the bedside clock rolled past the hour."]
+  spa_ear_cleaning: [
+    ["羽尖扫过左耳，你肩膀猛地一缩，后脑勺差点磕到对方的下巴。托着你后颈的手跟着紧了一下，两个人都吓了一跳。“这儿怕痒？”你点点头，把耳朵稍稍偏过去，指给对方看是哪一小块。这回羽尖绕过那里，沿着耳廓慢慢扫下来。你攥着衣角的手渐渐松了，放心把脑袋的分量交到那只手里。快收尾时，你反倒想再试试刚才那处，便自己往羽尖上轻轻挨了一下。还是痒，你笑得肩头直颤，却没躲。对方也笑了，这回你枕在对方腿上，先感觉到那点轻颤，才听见笑声。", "The feather brushed your left ear. Your shoulder jerked up and your head nearly caught {pos} chin. The hand under your neck tightened. You'd startled each other. “Ticklish there?” You tipped your head and pointed out the spot. This time the feather skirted it and swept slowly down the rim of your ear. Your grip on your shirt loosened. You let your head rest fully in that hand. Near the end you found yourself curious about the spot after all, and tipped your ear to meet the feather. Still ticklish. Your shoulders shook with laughter, but you stayed put. With your head in {pos} lap, you felt {obj} start to laugh before you heard it."]
   ],
-  cunnilingus_raw: ["paired",
-    ["你们刚找对位置就都忍不住笑了。等笑声停下来，动作才渐渐变得默契。", "You both laughed just as you found the right position. Once the laughter passed, it became easier to move together."],
-    ["你用手指在{p}手背上轻点了一下。{p}会意停住，等你缓过来才继续。", "You tapped {pos} hand lightly. {Sub} understood, waited, and continued only after you caught your breath."],
-    ["结束时，你们谁也没急着翻身。{p}把滑到床沿的枕头捞回来，分了半边给你。", "Neither of you hurried to move afterwards. {Sub} rescued the pillow slipping off the bed and shared it with you."]
+  car_backseat_raw: [
+    ["安全带扣硌着后腰，你不得不侧过身。对方以为你要停，刚往后退，你便把碍事的带扣塞进坐垫缝里，拉着人坐回你腿上。这回没用防护，赤裸的下身重新贴紧时，你们都为那一下热意吸了口气。车里窄，每动一次只能挪很小的一截，反倒让每一寸摩擦都清清楚楚。最后你撑着车窗的手顺着雾气滑下来，被对方接住，两个人歪在后座上喘了好一阵才分开。", "The buckle dug into your back and forced you sideways. Thinking you wanted to stop, your partner drew back. You shoved the buckle between the cushions and drew them back onto your lap. Without a barrier, the heat of your bare sexes meeting again made you both inhale. There was room for only the shortest movements, which made every inch of friction distinct. At the finish your bracing hand slid down the misted window into your partner's waiting palm. You lay at an angle across the back seat, catching your breath together."]
   ],
-  blowjob_raw: ["quiet",
-    ["{p}留意到你一直抓着床沿，停下来问了句还好吗。等你回答以后，节奏比刚才放缓了一些。", "{Sub} noticed your grip on the edge of the bed and paused to check in. The pace eased after you answered."],
-    ["你抬手让{p}等等。那几秒只听见窗外的车声，等你点头，{p}才靠回来。", "You raised a hand for a pause. For a moment there was only traffic outside. {Sub} moved closer when you nodded."],
-    ["{p}先把灯调亮了一点，让你能看清杯子在哪。你喝完水，才说起刚才那次停顿。", "{Sub} turned up the lamp so you could find your glass. You brought up the moment you paused after taking a drink."]
+  ktv_booth_raw: [
+    ["包厢反锁着，低音隔着沙发一下下撞上腰。你们褪下衣物，没用防护就贴到一起。起先你还能跟着副歌，贴着对方耳根哼两句。唱到低音，那人胯下一颤，原先压着拍子的动作一下急了起来。你被带得漏掉半句，这才发觉耳朵也能这么敏感。到最后你们的喘声把彼此贴得很近，连什么时候切了歌都没听见。歇下来，对方用指尖点点耳后：“刚才那一句，是这里。”", "The booth was locked, the bass thudding through the sofa into your hips. You slipped out of your clothes and pressed together without protection. At first you could still hum the chorus against your partner's ear. One low note sent a tremor through their hips and the measured rhythm quickened. You lost half a line. So that was how sensitive an ear could be. By the finish you were so close, breathing into each other's necks, that neither noticed the track change. Afterwards a fingertip tapped the spot behind the ear. “That's where I felt that line.”"]
   ],
-  anal_condom: ["steady",
-    ["你要{p}慢一点，{p}便停住等你重新找好姿势。你们都准备好以后，才继续。", "You asked to slow down. {Sub} paused while you got comfortable, and you continued when you were both ready."],
-    ["一只靠枕压得你肩膀不舒服。{p}帮你把它挪开，等你松下肩来，才重新靠近。", "A cushion pressed awkwardly against your shoulder. {Sub} moved it and waited for you to relax before coming closer."],
-    ["停下来时{p}先去收拾包装。你们关掉刺眼的顶灯，只留了床边那盏小灯。", "{Sub} put the wrapper away when you stopped. You turned off the harsh overhead light and left just the bedside lamp on."]
+  sweat_jock_ride_condom: [
+    ["套戴稳了，他带着训练场上那股热汗味跨过你的腿。你刚搂上去，掌心就在他肩头打滑，脸一下贴进汗湿的胸口。他以为你要躲，停了半拍，你却听着他胸腔里急促的心跳，把两腿更紧地扣在他身侧。他低低笑了一声，重新动起来。这次隔着薄套也能感觉到临近高潮时彼此的颤动。等你贴在他身上缓过来，腕上的运动表才响，你拍拍他胸口：“这个我早就听见了。”", "Condom snug, he swung a leg over yours, bringing the hot, salty smell of practice with him. Your palm slipped off his shoulder and your cheek landed against his sweaty chest. He paused, thinking you wanted to pull away. Listening to his racing heart, you tightened your legs around him instead. He gave a low laugh and started moving again. Even through the thin condom you could feel each other's tremors as you neared climax. You were recovering against him when his watch sounded. You tapped his chest. “Heard that a while ago.”"]
   ],
-  strapon_raw: ["steady",
-    ["卡扣硌得你有点分心。你们暂停调整，{p}等你亲手拨到合适的位置才继续。", "A buckle was digging in. You paused to adjust it, and {sub} waited until you found a better position."],
-    ["你拉住{p}的手腕，示意先别动。等两个人都稳下来，你才告诉{p}刚才哪里不合适。", "You took {pos} wrist to ask for a pause. Once you were both steady, you explained what hadn’t felt right."],
-    ["解下束带以后，{p}把它放回桌上。你们站着缓了一阵，才各自找回落在椅背上的衣服。", "Once the harness was off, {sub} placed it on the table. You stood for a moment before gathering your clothes from the chair."]
+  sweat_jock_ride_raw: [
+    ["他把球衣垫到你背后，没戴套就和你缠到了一起。你以为刚打完球的人总该累了，胯骨贴紧时才感觉到他还有多大劲。汗沿着他下巴滴到你上唇，咸得你抿了一下嘴，他便低头把那滴汗吻走。你舔到他嘴角时，他的腰反倒先软了一拍。你顺势搂住他，把剩下那几下带到两个人都尽了兴。等他额头沉到你肩上，方才还结实绷紧的背这才彻底放松下来。", "He tucked his jersey beneath your back and tangled up with you without a condom. You'd assumed practice would have worn him out. The strength in his hips when they met yours said otherwise. Sweat dripped from his chin onto your upper lip. You tasted salt and he bent to kiss it away. When your tongue caught the corner of his mouth it was his hips that faltered. Holding him close, you led those last few movements until you were both spent. Only as his forehead settled on your shoulder did the taut muscles of his back finally loosen."]
   ],
-  unwashed_toy_swap: ["uneasy",
-    ["结束后你看到桌上的玩具，手伸过去又收了回来。刚才没先说清楚的事，这时才想起来。", "You reached for the toy afterwards, then thought better of it. Only then did the things you hadn’t discussed come back to you."],
-    ["{p}伸手把玩具挪到一边。你们停下来，看着那小片空出来的桌面，才聊起刚才为什么那么急。", "{Sub} set the toy aside. You stared at the cleared patch of table for a moment before talking about why you’d rushed."],
-    ["嗡鸣没了，你才觉得屋里安静得过分。{p}问你在想什么，你指了指两个人共用过的东西。", "Once the humming stopped, the room seemed too quiet. When {sub} asked what was on your mind, you gestured toward what you’d shared."]
+  sweat_coser_sock_finish: [
+    ["她把还带着靴筒里热气的长袜贴在你唇边，绒面上是淡淡的汗咸味。另一只手隔着袜料抚上你腿间，你往她掌心靠过去，她却觉出绣边擦得你一缩，立刻换了个面。柔软的袜底贴住最敏感的地方，你这才舒展开腿，让她一直揉到高潮。她松开手时自己掌心也汗湿了。你替她把卷起来的袜面翻平，那颗刚才硌人的小星星，原来绣在角色名字末尾。", "She held a stocking, still warm from her boot, against your lips. The fleece tasted faintly of salt. Through the fabric her other hand stroked between your legs. You leaned into her palm, then flinched at the embroidered edge. Feeling it, she turned the stocking. With the soft sole against your most sensitive spot your thighs relaxed, and she rubbed you through to climax. Her own palm was damp when she let go. You unrolled the fabric together. The little star that had scratched you was sewn at the end of the character's name."]
   ],
-  vaginal_raw: ["uneasy",
-    ["你们停下来以后，有几秒谁都没开口。你先叫了声{p}，问要不要聊聊刚才怎么做的决定。", "For a few seconds after you stopped, neither of you spoke. You broke the silence and asked if you could talk about the choice you’d made."],
-    ["{p}把水放近一些。你喝了一口，脑子里反复响的却是刚才那个没有确认就点下去的决定。", "{Sub} brought the water closer. You took a sip, but your mind kept circling the moment you’d hurried into the decision."],
-    ["床边的灯亮起来，{p}还坐在原处。你找了个舒服的位置坐下，趁记忆还清楚，把刚才没说完的话接上。", "The bedside lamp came on. {Sub} was still sitting where you’d left {obj}, so you got comfortable and finished the conversation while it was fresh."]
+  sweat_coser_boot_ride_raw: [
+    ["靴子落地，她只穿着那双过膝袜跨坐上来。没有套也没有隔膜，两个人赤裸贴紧，袜面却还暖烘烘地蹭着你大腿外侧。你顺着袜口扶住她，她便借着你手掌的支撑调整胯下的角度。刚才一直打滑的地方终于磨实，她脚趾在袜底蜷起，整个人往你身上一沉。你也跟着那几下起伏到了顶。她俯下来歇气时，一只袜口滑到了膝弯。你要替她拉，她却把你的手领回自己腰上。", "Her boots hit the floor and she climbed astride you wearing just the thigh-highs. With no condom or dam between you, your bare sexes met while the warm stockings brushed the outsides of your thighs. Your hand at her cuff gave her the purchase to change the angle of her hips. Where she'd been slipping she finally found firm friction. Her toes curled inside the stockings and her weight settled on you. Those last few movements brought you over with her. One cuff had fallen behind her knee. You went to pull it up. She guided your hand back to her waist."]
   ],
-  anal_raw: ["uneasy",
-    ["你先把{p}叫停。喘匀了气以后，这才说起刚才节奏太快，有件事你还没来得及确认。", "You asked {obj} to stop. Once your breathing settled, you explained what you hadn’t had a chance to check in the rush."],
-    ["你们分开时，枕头被推到了床角。{p}把它捞回来，你却先问起刚才那个没说清楚的决定。", "When you moved apart, the pillow slid to the edge. {Sub} caught it, but your mind was already on the choice you hadn’t talked through."],
-    ["{p}问你是不是哪里不舒服。你想了想，把身体的感觉和心里的担心分开说了。", "{Sub} asked if anything felt uncomfortable. You took a moment to put the physical feeling and the worry into separate words."]
+  climber_iron_grip_condom: [
+    ["三根手指戴好指套，对方让你握住小臂，说想变轻就捏一下。起先你还要盯着那只手，等指节真的在体内抵住敏感点，已经只顾得上摸掌心底下那两道绷起的筋。你快到时本能地一捏，力道果然轻下去，却恰好停在你最受不住的位置。高潮被那几根稳稳托住的手指拖得很长。等你松手，对方看了看胳膊上浅浅的指印，把手臂递回来让你比：“看来你的握力也不差。”", "With three fingers in fresh cots, your partner offered a forearm to hold. A squeeze would mean less pressure. At first you watched the hand, but once the knuckles found the sensitive spot inside you all you could attend to were the taut tendons under your palm. As you neared the edge you squeezed instinctively. The pressure eased, leaving the fingertips right where you felt them most. Held there, your climax stretched out. Afterwards your partner held up the forearm with its faint finger marks. “Quite a grip on you, too.”"]
   ],
-  wild_quickie: ["outside",
-    ["巷口的灯灭了又亮。你们停住等光线稳定，才发现两个人都还攥着各自的外套。", "The light at the end of the alley flickered. You stopped until it steadied and realized you were both still clutching your coats."],
-    ["墙砖凉得出奇，{p}发现你缩了下肩，便换到背风的一边。", "The bricks were colder than you expected. When you hunched your shoulders, {sub} shifted to the side out of the wind."],
-    ["一阵风把纸袋吹过墙脚。你们看了一会儿，决定先把衣服扣好，再一块儿往外走。", "A gust pushed a paper bag along the wall. You watched it for a moment, then buttoned up and headed out together."]
+  climber_iron_grip_raw: [
+    ["对方没戴指套。中指上那块攀岩磨平了的茧刚贴到你，跟另外两根手指的触感就分出了区别。你说“中指再往回一点”，那只手依言一收，指腹在体内压实，你小腹立刻抽紧，话尾几乎没能说完。对方从你的反应里认准了那一处，力道由重转轻，偏偏不肯挪。第一阵高潮才过去，又被那点持续的压迫勾出一阵余颤。你撑住对方的手背缓了一会儿，才笑着把那块茧准确地点给人看。", "No finger cots this time. The flat climbing callus on the middle finger felt distinct from the other two at once. “Middle finger, back a little.” The hand curled to follow your words. Firm pressure inside made your lower belly contract before you could finish the sentence. Your partner had the spot now. The pressure softened but stayed precisely there, drawing a second tremor out of the first wave of your climax. You rested a hand on the back of that steady hand, then turned it over and picked out the callus without a second guess."]
   ],
-  car_backseat_raw: ["outside",
-    ["安全带卡扣硌在腰边，你们停下来把它塞回去。车厢终于没那么挤了。", "A seat belt buckle dug into your side. You tucked it out of the way, and the car finally felt a little less cramped."],
-    ["后窗慢慢蒙上一层雾。{p}用手背擦开一小块，确认外头还有盏路灯亮着。", "The rear window fogged over. {Sub} wiped a small patch clear and saw that one streetlight was still on."],
-    ["你们前后坐好后，{p}才想起来问要不要开条窗缝。凉风灌进来，你把安全带扣上了。", "Once you’d settled into your seats, {sub} thought to crack a window. Cool air came in as you buckled up."]
+  fm_mirror_standing_raw: [
+    ["他从背后托起你一条腿，没戴套的阴茎缓缓顶进来。镜子里你还在找落脚点，他却先看见你攀在他肩上的手指紧得发白，把臂弯往上一送，恰好稳稳托住你的膝窝。你试着放松大腿，他便进得更深，那股充实感逼得你在镜前张开嘴，却没发出声。他从倒影里看见了，守着这个角度陪你一直到高潮。放你落地时，他肩头还留着几枚浅浅的指甲印。", "He lifted one of your legs from behind and eased his bare cock inside. You searched the mirror for a foothold. He saw your fingers going white on his shoulder first and raised his arm until it cradled your knee. You relaxed your thigh and he slipped deeper. The fullness opened your mouth in the mirror without a sound. He saw that too and held the angle through your climax. When he lowered you to the floor, faint crescents from your nails still marked his shoulder."]
   ],
-  ktv_booth_raw: ["outside",
-    ["自动续播跳到一首熟歌，鼓点隔着沙发传过来。你们谁都没想起来去切。", "Autoplay found a song you both knew. You felt its beat through the sofa, and neither of you thought to skip it."],
-    ["屏幕的光忽暗忽亮，{p}摸到遥控器，把音量压到刚好能听见对方。", "The screen kept brightening and dimming. {Sub} found the remote and lowered the volume enough for you to hear each other."],
-    ["{p}先捡起落到地上的麦克风。你把两杯冰水推到桌沿，等下一首歌自己播过去。", "{Sub} picked up the microphone from the floor. You brought both glasses of water to the edge of the table and let the next song play."]
+  mm_flip_flop_condom: [
+    ["第一轮你戴着套进入他，他始终扣着你的手腕，偏到射出来的那一刻忽然松了手。你以为是自己太重，低头看他，他只顾着喘，来不及解释。换上新套，轮到他从后面慢慢进入你。等他找到那个让你两腿发麻的角度，你原本抓在他小臂上的五指竟也自己张开了。他俯身接住你滑下来的手，陪你把高潮走完。你喘匀了才笑出来：“原来你刚才是这个意思。”", "In the first round you entered him wearing a condom. He held your wrist until the very instant he came, then suddenly let go. Had you been too rough? He was too breathless to explain. With a fresh condom he took his turn, easing into you from behind. When he found the angle that made both legs tingle, your fingers opened of their own accord on his forearm. He bent to catch your sliding hand and stayed with you through your climax. Only when you had your breath back could you laugh. “So that's what happened.”"]
   ],
-  prostate_handjob_condom: ["steady",
-    ["两边的节奏没对上。{p}先停下一只手，确认你舒不舒服，再让两边慢慢配合起来。", "The two movements were out of sync. {Sub} paused one hand to check in before bringing them back together."],
-    ["你用手势让{p}等等。等你重新坐稳，{p}才跟着你数的节拍继续。", "You signaled for a pause. Once you were settled again, {sub} followed the count you set."],
-    ["结束后{p}把刚才用的东西分开收好。你活动了下压麻的手肘，才察觉自己一直在笑。", "Afterwards, {sub} put everything away separately. You moved your numb elbow and realized you’d been smiling."]
+  mm_rimming_raw: [
+    ["他趴好，提醒你左边怕痒。你没用隔膜，先用舌尖沿着肛门右侧慢慢舔了一圈。他原先缩起来的肩膀落回枕上，臀部反而迎了过来。换他回敬，你才发现最难熬的是靠近前那一下热气，大腿自己就绷紧了。他没赶着往里探，等你呼出那口气才顺着你放松的地方舔进去。到他抬起头，你还趴着舍不得动，只把手往后递，让他知道刚才那几下有多合你心意。", "He lay down and warned you his left side was ticklish. Without a dam, you traced the right side of his anus slowly with your tongue. His raised shoulder settled onto the pillow and his hips came up to meet you. When he returned the favor, you discovered that the warm breath just before contact was enough to tense your thighs. He held back until you exhaled, then followed the yielding ring with his tongue. Even after he lifted his head you lingered on the pillow, reaching back for his hand to tell him just how much you'd liked it."]
   ],
-  prostate_handjob_raw: ["uneasy",
-    ["你一下顾不过来两边的感觉，伸手按住{p}。{p}停下来，让你说清楚想怎么继续。", "It was hard to take in both sensations at once. When you reached for {obj}, {sub} stopped and let you say how you wanted to proceed."],
-    ["停下来之后，你才发现自己刚才一直没开口。{p}把手收回去，留给你一点说话的空当。", "When you stopped, you realized how quiet you’d been. {Sub} drew back and gave you room to speak."],
-    ["你们分开坐了一阵。{p}没追问过程，先问你有没有什么需要说清楚的。", "You sat apart for a bit. {Sub} asked if there was anything you needed to talk through."]
+  thigh_grind_tease: [
+    ["你跨坐在他大腿根上，没让他进入，只把下身紧紧贴住他。你低头凑到他耳边问“这样呢”，嘴唇擦过耳尖，他那条腿猛地绷紧，正好迎着你最敏感的地方往上一顶。你没防备，尾音一下抬高了。他听出你喜欢，便攥着你的腰，等你每蹭回来时才屈膝顶一下。到最后你只顾埋头喘，他耳尖红透了还贴过来，要听你把那句话问完。", "You sat astride the root of his thigh, keeping him outside and pressing your sex firmly against him. “Like this?” you murmured by his ear. Your lips grazed its tip. His thigh tightened and lifted straight into your most sensitive spot, sending the end of the question up an octave. He heard how much you liked it. Holding your waist, he flexed his knee to meet each return stroke. By the finish all you could do was breathe into his shoulder. His ear was bright red and still he tipped it closer, waiting for the rest of your question."]
   ],
-  pegging_condom: ["steady",
-    ["她看你没站稳，先停下来扶住你。等你把重心移回来，她才问要不要接着来。", "She caught you when you lost your footing, then waited for you to get steady before asking if you wanted to continue."],
-    ["她把速度降下来，等你用手指敲了两下才继续。后来你们也一直用这个信号。", "She eased up and waited for two taps from you before continuing. You kept using that signal."],
-    ["卡扣解开时响得比预想更清楚。她把束带放到一边，让你先坐稳再起身。", "The buckle clicked louder than expected. She put the harness aside and had you sit for a moment before getting up."]
+  oil_body_slide: [
+    ["油从他胸口淌进腹肌间的浅沟，你俯身贴过去，胸腹一路滑到他腰间。最初抹得太滑，你怎么用力都蹭不到想要的地方。他感觉出你在找，把大腿稍稍抬高。你再往上一滑，腿根这才有了结结实实的摩擦。你沿着那道弧度反复磨，他的腹肌在你身下越绷越紧。两个人没真进入，照样贴着彼此到了顶点。油在皮肤上慢慢凉下来，他把薄被勾过来，你还枕着那片终于松软下去的小腹。", "Oil ran down the grooves of his belly. You leaned into him and slid chest to chest, then belly to waist. At first everything was too slick to find the friction you wanted. Feeling you search, he lifted his thigh a little. On the next upward slide you found firm pressure against your groin. You followed the curve again and again, feeling his stomach tighten beneath you. Neither of you needed penetration to come pressed close like that. As the oil cooled he drew the blanket over you. You stayed with your cheek against his belly, soft at last."]
   ],
-  pegging_raw: ["uneasy",
-    ["她发现你手一直抓着床沿，主动停了一下。你松开指节，这才把心里那句迟到的顾虑说出来。", "She saw your grip on the bed and paused. You loosened your fingers and finally voiced the concern you’d been holding back."],
-    ["她退开后没急着解束带，先等你把刚才那段说完。你越说，越清楚自己介意的是什么。", "She backed off without rushing to take off the harness and let you finish. Saying it aloud made the concern clearer."],
-    ["你们把用过的东西留在桌上，先并排坐了会儿。她问起刚才是在哪一步开始着急的。", "You left everything on the table and sat together. She asked when things had started to feel rushed."]
+  breast_play: [
+    ["你隔着掌心托起她的乳房，拇指还没碰到乳尖，那一点已经在凉空气里绷紧。她怕痒似的缩了下肩，自己却握着你的手让你揉得重些。等你俯身含住一侧，她轻轻拽住你的头发，把另一侧也送近了些。你交换着亲过去，直到她满足地舒了口气，手指才从你的发间一点点梳开。", "You cupped her breasts. Before your thumbs reached the nipples they'd already tightened in the cool air. Her shoulders twitched as if it tickled, yet she closed her hands over yours to ask for more pressure. When you took one nipple in your mouth, she caught your hair and offered the other side too. You went back and forth until a satisfied sigh escaped her and her fingers slowly combed themselves free."]
   ],
-  leather_whip_dom: ["checkin",
-    ["项圈扣好以后，她先把手放低，等你再确认一次信号。动作开始时，你知道怎样让她停下来。", "Once the collar clicked shut, she lowered her hand and waited for you to confirm the signal. You knew how to ask her to stop."],
-    ["你敲了下她的手背，她马上停住。房间静下来以后，你才把刚才那一拍说清楚。", "You tapped the back of her hand. She stopped at once, and you talked through that moment once the room went quiet."],
-    ["她把东西收回桌面，先问要不要摘下项圈。你点头，她才伸手去找搭扣。", "She set everything back on the table and asked whether to take off the collar. She reached for the clasp when you nodded."]
+  outercourse: [
+    ["谁都没急着把最后一层衣物脱掉。起初膝盖挨着膝盖，动起来总隔着一截空隙。对方干脆把你拉到腿上，裤缝一下顶到最敏感的地方，你话说到一半就咬住了下唇。对方察觉你把重心往哪边偏，便屈起那条腿，稳稳托着你磨到尽兴。等你下来，那道被蹭歪的裤缝还斜着，两个人低头看了一眼，又想起你方才没说完的半句话。", "You kept the last layer of clothing on. Knee to knee, you couldn't quite close the gap until your partner drew you onto their thigh. A seam caught your most sensitive spot and you bit off the end of a sentence. Feeling you shift your weight, your partner raised that leg and held it steady while you rubbed against it to your finish. When you slid off, the seam was still crooked. You both glanced down and remembered exactly where your sentence had broken off."]
   ],
-  vibrating_buttplug: ["checkin",
-    ["遥控器一直搁在你伸手能碰到的地方。{p}每次想换节奏，都先等你抬眼确认。", "The remote stayed within your reach. Before changing the rhythm, {sub} waited for your eye contact."],
-    ["嗡鸣突然停了。原来{p}注意到你在走神，想先听听你还愿不愿意继续。", "The buzzing stopped. {Sub} had noticed you drifting and wanted to hear whether you still wanted to continue."],
-    ["收尾时，你把遥控器翻面放下。{p}看了一眼，理解了你的意思，跟着把手也松开了。", "You put the remote face down at the end. {Sub} saw it, understood, and let go as well."]
+  footjob: [
+    ["对方先用脚心轻轻蹭了下试探，发现润滑太足，一使劲便从阴茎上滑开。两只脚跟合到一起才把它稳稳夹住，脚趾沿着龟头下缘一蜷，原来还嫌滑的那点湿意顿时恰到好处。两个人面对面望得清清楚楚，哪一下引得腰往前迎，下一下便原样送回来。最后在两只脚掌间射出来时，连方才一直绷着的脚背也跟着松了。", "A tentative pass with one sole slipped right off the well-lubed cock. Two heels together held it steady. As toes curled beneath the head, all that slippery warmth felt just right. Face to face, you could both see which stroke made the hips lift to meet it, and the next one came back exactly the same. At the finish semen spilled between the soles and even the taut arches relaxed."]
   ],
-  urethral_sounding: ["checkin",
-    ["金属托盘响了一声，你的注意力一下回到房间。{p}看见你走神，把手放下等你开口。", "The metal tray rang softly and brought your attention back. {Sub} noticed and lowered a hand to wait for you."],
-    ["你说今天不想再加码，{p}把东西放回原处。你们留了片刻，让突然绷紧的气氛散掉。", "You said you didn’t want to go further. {Sub} put everything back, and you took a moment to let the sudden tension pass."],
-    ["结束以后你把注意力转向窗外。{p}关掉近处的小灯，问你现在更想说话还是安静一会儿。", "Afterwards, you looked out the window. {Sub} switched off the nearby lamp and asked whether you wanted to talk or sit quietly."]
+  cosplay_costume_tease: [
+    ["你想替对方解开领口，结果摸了半天才知道那排扣子全是缝死的。对方憋着笑，把你的手带到腰侧真正的暗扣上，却只解了一颗，剩下的衣料还贴得紧紧的。你们隔着那一层慢慢厮磨，最初弄错的那枚硬扣时不时硌到你掌根，反倒成了你每次该收手的位置。两个人都尽了兴，镜子里那套衣服居然还穿得齐整，只有领口被你摸歪了。", "You tried to undo the collar. It took a while to realize every button down the front was sewn in place. Trying not to laugh, your partner led your fingers to the hidden fastening at the waist, opening just one snap. You rubbed against each other through the snug fabric. The false button kept nudging your palm and became your cue for how far to move. Afterwards the costume looked remarkably intact in the mirror, apart from the collar you'd tugged crooked."]
   ],
-  cosplay_costume_tease: ["playful",
-    ["衣袖的暗扣勾住了另一个人的领口。{p}忍着笑把它解开，还不忘把台词接完。", "A sleeve catch snagged on the other collar. {Sub} freed it without breaking character, though the smile nearly gave it away."],
-    ["披风滑到椅背上，{p}背过手把它拢回来。你看见{p}笑了一下，差点忘记自己演的是谁。", "The cape slipped over the chair. {Sub} gathered it up and smiled, and you almost forgot your own role."],
-    ["退开后{p}还戴着一只手套。你提醒{p}，{p}没急着摘，先用那个角色的口吻向你道别。", "After you stepped back, {sub} still had one glove on. When you pointed it out, {sub} stayed in character long enough to say goodbye."]
+  mutual_oral_mm: [
+    ["他起先还想跟你比谁撑得久。你把他的阴茎含进嘴里，刚在系带上舔了一下，自己这边也被他猛地吸紧，差点连鼻息都乱了。两个人倒着抱在一起，看不见表情，只能从对方忽然放慢的舌头猜是哪一下奏了效。最后是他先松了口，急着在你大腿上敲了两下，你抬头接住他射出来的那一刻，他也用手把你带到了头。", "At first he wanted to see who could hold out longer. You took his cock into your mouth and touched the frenulum with your tongue. His answering suck nearly stole your breath. Head to toe, neither could see the other's face. The sudden slowing of a tongue was the only giveaway when a stroke landed just right. He let go first and tapped your thigh twice. As you raised your head and caught his release, he finished you with his hand."]
   ],
-  bear_body_worship: ["quiet",
-    ["暖油还留在{p}胸前，{p}侧身让你靠稳。你们没说话，听着空调停了一轮。", "Warm oil still shone on {pos} chest. {Sub} shifted to give you somewhere to lean. You listened quietly until the air conditioner clicked off."],
-    ["油瓶被碰得滚了一小段。{p}伸手挡住瓶底，又慢慢把前臂放回你身边。", "The oil bottle rolled a little. {Sub} stopped it with one hand and settled that arm back beside you."],
-    ["你们各拿了毛巾的一端。谁也没抢着起身，干脆把那条毛巾铺开，靠着床头坐了会儿。", "You each took one end of the towel. Neither rushed to stand, so you spread it out and sat against the headboard."]
+  vaginal_condom: [
+    ["套子戴好，刚进去那段两个人都没敢动得太快。每次抽回一点，阴道收紧的那一瞬反倒比往里送时更清楚。你们试着把这一拍留长，外面的手掌也跟着从腰侧往下托了一点。原先还得开口商量的角度，这回只消胯骨一迎就能对上。临到最后谁也没急着加速，照那个舒服的深浅挨过高潮，才抱着喘了口气。", "With the condom on, you took your time at first. The moment the vagina tightened around each short withdrawal felt even clearer than the inward stroke. You lingered on that beat, a supporting hand shifting a little lower on a hip. Where finding the angle had taken words, now one slight lift was enough. Neither of you hurried the finish. You kept to that comfortable depth through the climax and caught your breath in each other's arms."]
   ],
-  sweaty_grappling_ride: ["paired",
-    ["{p}察觉你在用力撑住自己，便把重量挪开一些。你肩膀落下来的那刻，节奏也跟着慢了。", "{Sub} felt you bracing and shifted some weight off you. As your shoulders relaxed, the pace eased."],
-    ["垫子被推离原位，你们停下来把它拉回。重新靠近时，两个人都留了一点余地。", "The mat shifted, so you stopped to pull it back. When you moved closer again, you both left a little more room."],
-    ["你先听见{p}的呼吸短了一拍。{p}抬手示意歇一会儿，把汗擦掉才重新看你。", "You heard {pos} breath catch. {Sub} signaled for a break and wiped away the sweat before looking back at you."]
+  fm_cowgirl_condom: [
+    ["你替他把套戴好，扶着他肩膀跨坐下去。他本能地想往上顶，你轻轻按住他：“这轮我来。”你前后试了两下，发现只要把腰往前倾一点，每次坐到底都恰好磨到阴蒂。他感觉到你在那个位置多留了一拍，索性摊开手让你撑在他胸上。到你大腿酸软、伏下身时，他才把手臂合上来，连你最后那一下颤动也一起接住。", "You rolled the condom onto him and lowered yourself astride him, hands on his shoulders. He started to thrust up and you pressed him gently back. “My turn.” Two movements told you that leaning forward a touch brought your clit against him each time you settled fully. Feeling you linger on that beat, he opened his arms and let you brace against his chest. Only when your thighs weakened and you folded over him did he close his arms again, holding you through the last tremor."]
   ],
-  sweaty_grappling_ride_raw: ["uneasy",
-    ["你们都停住了，才看见垫子已经偏到一边。{p}先把重量移开，听你说刚才为什么犹豫。", "When you stopped, you saw how far the mat had shifted. {Sub} moved away and listened as you explained your hesitation."],
-    ["汗从眉骨滑下来，你抹了一把，先开口说节奏和边界得重新确认。{p}这才坐回原处。", "You wiped sweat from your brow and said you needed to check the pace and boundaries again. {Sub} sat back."],
-    ["{p}抓了条毛巾递到你手里。你擦完脸没急着还，问起那一步究竟是什么时候决定的。", "{Sub} handed you a towel. You wiped your face, kept the towel in your hands, and asked when you’d made that choice."]
-  ],
-  wild_window_condom: ["outside",
-    ["玻璃上映出两个人的影子。你一只手扶稳窗边，{p}等你重新站稳才靠过来。", "Two silhouettes reflected in the glass. You steadied yourself by the window, and {sub} waited until you had your footing."],
-    ["窗帘扫到手背，凉得你顿了一下。{p}把帘子拉回去，给你留了一点站的位置。", "The cool curtain brushed your hand. {Sub} drew it back to give you more space to stand."],
-    ["等你双脚重新落稳，{p}才松开手。你们并肩看了会儿楼下那条不怎么亮的路。", "Once both feet were steady, {sub} let go. You stood together and looked down at the dim road."]
-  ],
-  wild_kitchen_counter_raw: ["outside",
-    ["冰凉的台面让你下意识缩了一下。{p}看见了，先挪开杯子，腾出地方让你坐稳。", "The cold counter made you flinch. {Sub} cleared away a glass so you could get settled."],
-    ["背后冰箱突然启动，你们都听清了那阵低鸣。停下来的时候，你先说起刚才太仓促的决定。", "The refrigerator kicked on behind you. Its hum filled the pause as you brought up the choice you’d made too quickly."],
-    ["{p}把台面上的玻璃杯扶正。你慢慢站回地上，这才觉得厨房的灯开得太亮。", "{Sub} set a glass upright on the counter. As you got back to your feet, you noticed how bright the kitchen lights were."]
-  ],
-  ts_girl_tops_you_condom: ["steady",
-    ["她问你现在还舒服吗，等到回答以后才换了个角度。你没想到自己松了那么大一口气。", "She checked if you were still comfortable and waited for your answer before changing position. You hadn’t expected to feel so relieved."],
-    ["你把手往她肩上搭了搭。她会意放慢，给你留出足够时间再点一次头。", "You placed a hand on her shoulder. She slowed down and gave you time to nod again."],
-    ["结束后她把水杯顺手放在你这边。你们换回寻常的说话声音，先聊了两句窗外的雨。", "She put the water on your side afterwards. You went back to speaking in your ordinary voices and talked about the rain."]
-  ],
-  ts_girl_tops_you_raw: ["uneasy",
-    ["她看你突然安静下来，停住没再靠近。你缓了一下，终于说起刚才没确认的事。", "She noticed you go quiet and stopped where she was. After a moment, you brought up what you hadn’t checked."],
-    ["你摸到被子边往自己身上拉了一点。她没有催你，只问现在说话方不方便。", "You pulled the edge of the blanket closer. She gave you time and asked if you wanted to talk now."],
-    ["她把窗户关上，外面的车声一下远了。你先说了自己为什么犹豫，她等你说完才答。", "She shut the window and the traffic faded. You explained what had made you hesitate, and she waited for you to finish."]
-  ],
-  ts_mutual_oral: ["paired",
-    ["你们都有些顾不过来，干脆先停下来调整位置。她问你准备好没有，你点头时两个人又笑了。", "You both had trouble keeping up, so you stopped to get comfortable. She checked if you were ready and you both laughed when you nodded."],
-    ["她摸到你攥住的那只手，指尖轻点了两下。你会意停一停，等她把气喘匀。", "She found your clenched hand and tapped twice. You paused while she caught her breath."],
-    ["你们分开时她顺手把枕头转了个方向。躺下来以后，你们都听见了对方慢下来的呼吸。", "She turned the pillow around when you moved apart. As you lay back, you could hear each other’s breathing settle."]
-  ],
-  ts_swordplay_frottage: ["playful",
-    ["精油在掌心里放得太多，你们都差点没扶稳。她先笑出来，空出一只手去够毛巾。", "There was too much oil in your palms and you nearly lost your grip. She laughed first and reached for a towel."],
-    ["你们说好要比个先后，中途却谁也没再提比分。她抬头时，你只顾着回她一个笑。", "You’d made it a contest but neither of you brought up the score again. When she looked up, you just smiled back."],
-    ["她问到底谁赢了。你看了眼被碰倒的油瓶，说大概应该给负责收拾的人颁个奖。", "She asked who’d won. You glanced at the fallen oil bottle and said the prize should go to whoever cleaned up."]
-  ],
-  ts_cowgirl_anal_ride: ["paired",
-    ["她换重心时动作顿了一下。你托了下她的手肘，她确认站稳，再把想要的节奏说给你听。", "She hesitated as she shifted her weight. You steadied her elbow and, once balanced, she told you what pace she wanted."],
-    ["她先停下来拨开挡住视线的头发。你把靠枕往她那边推了些，两个人等了一拍才继续。", "She paused to sweep the hair from her eyes. You pushed a cushion her way and you both waited a beat before continuing."],
-    ["她缓过来后坐在床沿。你把水递过去，直到杯子落稳了，你们才开始说话。", "She sat on the edge of the bed after catching her breath. You passed her a glass and waited for it to settle before speaking."]
-  ],
-  ts_doggy_anal_drip: ["steady",
-    ["她让你留一秒给她调整手肘。等她撑稳，你仍然等到她亲口说可以了，才接上刚才的节奏。", "She asked for a second to adjust her elbow. Once she was steady, you waited for her to say she was ready before picking up the pace."],
-    ["她回头看你时，眼睛被头发挡住了一半。你们停下来，她把头发拢好才重新开口。", "Hair covered half her face when she looked back. You paused while she pushed it away and spoke again."],
-    ["收尾时她先把膝下的靠枕抽了出来。你接过去放好，等她起身后才一起去开灯。", "She pulled the cushion out from under her knees. You put it aside and waited for her to get up before you turned on the light."]
-  ],
-  spa_ear_cleaning: ["quiet",
-    ["羽绒碰到耳边时你缩了一下，{p}把手撤开，让动静重新慢下来。", "You flinched at the feather by your ear. {Sub} withdrew and let everything slow down again."],
-    ["{p}换手时勺柄在托盘上轻响。那声之后只剩低低的风声，你不知什么时候放松了下巴。", "The handle tapped the tray as {sub} changed hands. After that there was only a low fan, and your jaw relaxed without you noticing."],
-    ["收尾时{p}先把东西摆好，才叫你慢慢睁眼。灯没那么刺眼，你在原处又坐了一会儿。", "{Sub} set the instruments down before asking you to open your eyes. The light was gentle enough to sit a little longer."]
-  ],
-  spa_dragon_handjob: ["quiet",
-    ["{p}先问精油的温度合不合适。你说温一些好，{p}就等掌心暖起来再碰你。", "{Sub} checked the temperature of the oil. When you asked for it warmer, {sub} waited for it to warm in the palms."],
-    ["{p}试了试不同的力道，让你指出哪一次比较舒服。你只抬了下手，{p}就把节奏记住了。", "{Sub} tried a few pressures and let you choose. A small gesture was enough for {obj} to remember the rhythm."],
-    ["结束后{p}递来热毛巾，先让你擦干净油，再解释刚才为什么停了两次。", "{Sub} handed you a warm towel, waited for you to wipe off the oil, then explained the two pauses."]
-  ],
-  spa_phoenix_fingering: ["quiet",
-    ["毛巾边翘了起来，{p}先把它掖好。你说这个角度自在些，{p}就请你再确认一次。", "The towel curled up at the edge and {sub} tucked it back in. You said the new angle felt better, and {sub} checked once more."],
-    ["{p}听见你吸了口气，立刻放松手上的力道。你不用等到不舒服，已经能说要慢一点。", "{Sub} heard you draw a breath and eased up straightaway. You could ask to slow down before anything became uncomfortable."],
-    ["{p}拿走沾了精油的布，你才发现自己一直闭着眼。睁眼时，桌边已经多放了一杯水。", "{Sub} took away the oily cloth, and you realized you’d had your eyes closed. When you opened them there was a glass of water beside you."]
-  ],
-  spa_nuru_prostate: ["checkin",
-    ["抹了油的床面有点滑，你们先停下把垫巾铺平。确认你能撑稳以后，{p}把手移回原处。", "The oiled surface was slippery. You paused to straighten the mat, and {sub} waited until you were steady before returning a hand."],
-    ["你告诉{p}刚才那一下过重。{p}收手重新确认你的意思，之后每次改变节奏都留了停顿。", "You said the last movement had felt too heavy. {Sub} drew back to check in and paused before each change after that."],
-    ["结束时{p}先把油瓶盖好，才给你递来毛巾。那片安静比刚才的动作留得更久。", "{Sub} capped the oil before offering a towel. The quiet lingered longer than the activity had."]
-  ],
-  spa_nuru_gspot: ["checkin",
-    ["{p}接住滑下去的靠枕，顺手问你要不要换边。你说歇一小会儿，节奏便整个停了下来。", "{Sub} caught the slipping cushion and asked if you wanted to turn. You asked for a moment, and everything stopped."],
-    ["你举手让{p}等等。{p}把手退回到你看得见的地方，等你自己说想怎么调整。", "You raised a hand for a pause. {Sub} brought both hands back into view and let you say what you wanted to change."],
-    ["桌边的热毛巾还冒着一点白气。{p}把它递到你手里，两个人先商量怎么把黏在床上的垫布收起来。", "The towel on the table was still steaming faintly. {Sub} handed it to you, and you worked out how to gather the mat."]
-  ],
-  sm_collar_crawl_hand: ["checkin",
-    ["项圈带子的皮革有点硬。{p}先确认松紧，让你示范了一次刚说好的停止信号。", "The leather collar felt stiff. {Sub} checked the fit and asked you to show the agreed stop signal once."],
-    ["你敲了两下地板，{p}马上松开。等你重新站稳，{p}才问这段要怎么收尾。", "You tapped the floor twice and {sub} let go immediately. Once you were steady, {sub} asked how you wanted to end it."],
-    ["{p}把项圈解下来摊平在桌上。你们换回平时说话的语气，确认刚才有没有需要再聊的地方。", "{Sub} removed the collar and laid it flat. In your ordinary voices, you checked whether anything still needed talking through."]
-  ],
-  sm_heels_stocking_foot: ["checkin",
-    ["鞋跟一碰地板，你就抬头确认了位置。{p}看出你有些紧张，停下来重新问了一次。", "The heel clicked against the floor and you looked up to place it. {Sub} sensed your tension and paused to check again."],
-    ["丝袜勾在鞋扣上，{p}退开去解。这个停顿也给了你机会，重新说清楚想保留的界线。", "The stocking caught on a buckle and {sub} stepped back to free it. The pause gave you time to restate your limits."],
-    ["脱下鞋以后，{p}把刚才扮演的口气收了起来。你们并排坐好，先说哪些地方想保留。", "After taking off the shoes, {sub} dropped the role-play voice. You sat together and talked about which parts you’d want again."]
-  ],
-  sm_uplug_facesit_drain: ["checkin",
-    ["你用约好的信号让一切停了下来。房间里只剩很轻的嗡声，{p}把开关关了，等你开口。", "You used the agreed signal to stop everything. A faint hum was left in the room until {sub} switched it off and waited for you to speak."],
-    ["停下来后你先确认能舒服地呼吸。{p}让出了位置，把水放在你伸手就能碰到的地方。", "After you stopped, you made sure you could breathe comfortably. {Sub} gave you space and set water within reach."],
-    ["遥控器被放回桌上，声音停得很干脆。你用自己的话说了一遍刚才的感受，{p}听到最后才答。", "The remote went back on the table and the sound cut out. You described how the scene felt, and {sub} listened to the end."]
-  ],
-  sm_bondage_pierced_oral: ["checkin",
-    ["蒙眼时你分不清{p}离你多远，便用先前说好的信号问了一次。{p}停下来，说明自己就在旁边。", "With the blindfold on, you couldn’t tell how close {sub} was. You used the agreed signal, and {sub} stopped to tell you where they were."],
-    ["你一示意想停，{p}就把手撤开。你先说想摘眼罩，等灯光重新落下来才接着说。", "When you signaled for a stop, {sub} pulled back. You asked to remove the blindfold and waited for the light before going on."],
-    ["束带解开后你转了转手腕。{p}没有问你表现得怎么样，先问你现在需要什么。", "You rolled your wrists when the restraints were off. {Sub} asked what you needed now before asking how it had gone."]
-  ],
-  sweat_jock_ride_condom: ["paired",
-    ["你伸手抹掉{p}眼角的汗。{p}顿了一拍，等你把手重新放稳才接着来。", "You brushed sweat away from {pos} eye. {Sub} paused until you had your hand steady again."],
-    ["床边的毛巾被你们踢远了。{p}先松手去够，回来时主动把节奏放慢。", "You’d kicked the towel out of reach. {Sub} let go long enough to retrieve it and came back at a slower pace."],
-    ["{p}捏了下你的手臂，提示要换个姿势。你们确认彼此都站稳以后，才重新靠近。", "{Sub} squeezed your arm to suggest changing position. You made sure you were both steady before moving close again."],
-    ["结束后你听见{p}一直在喘气。你把窗开了条缝，让凉风慢慢替掉满屋热气。", "You heard {obj} catching {pos} breath afterwards. You cracked the window and let cooler air push the heat out."]
-  ],
-  sweat_jock_ride_raw: ["uneasy",
-    ["你们一停，汗才顺着脖子往下淌。{p}伸手递来毛巾，问你为什么刚才忽然没了声音。", "Sweat started running down your neck as soon as you stopped. {Sub} offered a towel and asked why you’d suddenly gone quiet."],
-    ["垫子已经皱成一团。{p}先坐开一些，让你把想说的事说完。", "The mat had bunched up. {Sub} shifted back to give you room to say what was on your mind."],
-    ["{p}把窗打开，房间才终于没那么闷。你趁这一小段空当，重新提起刚才的决定。", "{Sub} opened the window and the room felt less stifling. You used the moment to bring up the choice you’d made."],
-    ["你先擦了擦脸，在椅背上找到自己的衣服。等你穿好，才叫{p}坐下来听你说。", "You wiped your face and found your clothes on the chair. Once dressed, you asked {obj} to sit and hear you out."]
-  ],
-  sweat_coser_sock_finish: ["playful",
-    ["道具沾了汗，{p}把它拎开透了会儿气，顺势问你还想不想继续角色扮演。", "The prop had gotten sweaty. {Sub} set it aside to air and asked whether you still wanted to stay in character."],
-    ["你用手势示意停，{p}马上退开。空气重新顺下来以后，你们才商量怎么收拾这套服装。", "You signaled to stop and {sub} moved away at once. Once you were breathing easily, you worked out how to put the costume away."],
-    ["一只袜子翻了边，{p}注意到以后低头笑了。你们索性把衣物放到一边，把窗推开。", "One sock had turned inside out. {Sub} noticed and laughed, so you put the clothes aside and opened the window."],
-    ["{p}拿来干毛巾让你先擦，自己把落在地上的配件逐一捡起来。你们等汗干了才换回平时的声音。", "{Sub} brought you a dry towel and picked the accessories up one by one. You waited for the sweat to dry before dropping the role-play voices."]
-  ],
-  sweat_coser_boot_ride_raw: ["uneasy",
-    ["靴跟在地板上敲了一声。你示意停下，{p}扶稳椅背以后才回头看你。", "A boot heel struck the floor. You signaled for a pause and {sub} steadied on the chair before looking back."],
-    ["{p}松开靴扣时出了点声响。你趁没了别的动静，开口说自己刚才有一步没想好。", "The boot clasp clicked open. In the quiet afterward, you said there was a step you hadn’t properly considered."],
-    ["靴子最后被并排放回墙边。{p}坐下来问你想先休息还是把刚才的话说完。", "The boots went back against the wall. {Sub} sat down and asked if you wanted to rest or finish talking."],
-    ["你们把汗湿的外套都挪开了。房间一下空出一片，正好让你们拉开距离、说清楚刚才的决定。", "You moved the damp outer layers aside. The cleared space let you sit a little apart and talk about what you’d chosen."]
-  ],
-  climber_iron_grip_condom: ["checkin",
-    ["你敲了下{p}的手背，{p}立刻放松手指。你活动了下腕关节，再把需要的力道说明白。", "You tapped {pos} hand and the grip relaxed immediately. You moved your wrist and explained what pressure felt right."],
-    ["{p}问你这个力道合不合适。你说往回一点，{p}照着调了之后，又停了一拍等你确认。", "{Sub} checked the pressure. You asked for a little less, and {sub} adjusted before pausing to check again."],
-    ["结束时{p}把用过的指套收好，随手在毛巾上擦了擦。你张开手掌活动了一会儿，终于把肩放松了。", "{Sub} put the used covers away and dried off on the towel. You opened and closed your hand until your shoulders relaxed."],
-    ["{p}留意到你下意识缩手，便把动作停在原处。你重新摆好手肘，自己决定什么时候接上。", "{Sub} noticed your hand pull away and stopped. You repositioned your elbow and chose when to pick up again."]
-  ],
-  climber_iron_grip_raw: ["checkin",
-    ["你的手掌一绷紧，{p}便松了力道。你们先停着，等你能说清哪个动作需要改。", "{Sub} loosened the grip as soon as your hand tensed. You paused until you could explain what needed to change."],
-    ["你把整只手摊开，示意今天到这里。{p}收手以后没有接着猜，直接问你现在需要什么。", "You opened your palm to signal that you were done. {Sub} withdrew and asked what you needed instead of guessing."],
-    ["{p}手上的旧茧擦过你手背，你注意到了。结束时你先问了句那道茧是哪次攀岩留下的。", "You felt an old callus brush your hand. Afterwards, you asked which climb had left it there."],
-    ["你把白毛巾拉到自己这边，清楚说刚才太快了。{p}把手放回膝上，等你继续说。", "You pulled the towel closer and said it had gone too fast. {Sub} rested both hands on the knees and let you finish."]
-  ],
-  fm_mirror_standing_raw: ["outside",
-    ["镜面里的倒影有点晃。你找回落脚的位置，先让他等等，再回头确认想不想继续。", "Your reflection shifted in the mirror. You found your footing, asked him to wait, and turned to check whether you wanted to go on."],
-    ["他把落在镜边的外套从你脚下拉走。你站直以后，才察觉刚才一直在借力。", "He pulled the coat out from under your feet. Standing straight, you realized how much you’d been leaning for support."],
-    ["结束后，你们从镜前退开两步。距离拉开，刚才那段没说完的话也终于有地方接上。", "You both stepped back from the mirror afterwards. With some space between you, there was room to finish the conversation."],
-    ["你抓住镜框让自己站稳，他没再催。等脚下站实，你才开口说刚才有一步太急了。", "You took the mirror frame to steady yourself. He waited, and once you had your footing you said one part had felt rushed."]
-  ],
-  mm_flip_flop_condom: ["paired",
-    ["轮到交换时你们先一起停下来，各自说了一遍还想不想继续。换好以后，才重新找节奏。", "When you reached the switch, you paused and each said whether you wanted to continue. You found a new rhythm only after changing over."],
-    ["第二份包装差点滑到床底。你接住了，{p}没忍住笑，说这次轮到你来定节拍。", "The second wrapper nearly slid under the bed. You caught it, and {sub} laughed and said it was your turn to set the pace."],
-    ["{p}调整靠枕给你留了位置。和上一轮不同，这次你们不说话也知道什么时候该停一下。", "{Sub} moved the pillow to make room. Unlike the first round, you both knew when to pause without having to say it."],
-    ["两轮结束之后，{p}先把包装收好。你们各自坐下来缓一会儿，笑着聊哪一轮更自在。", "After both rounds, {sub} cleared the wrappers. You sat for a bit and laughed about which round had felt easier."]
-  ],
-  mm_rimming_raw: ["quiet",
-    ["你挪动腿的时候碰到了床沿。{p}便停下来，等你重新把枕头垫到舒服的位置。", "Your leg bumped the edge of the bed. {Sub} paused while you rearranged the pillow."],
-    ["风从窗帘底吹进来，你打了个激灵。{p}伸手摸了摸你的肩，问要不要现在停。", "Air slipped under the curtain and made you shiver. {Sub} touched your shoulder and asked if you wanted to stop."],
-    ["你先用手势说等等。{p}停了足够久，你终于能把注意力放回自己的呼吸。", "You asked for a pause with a gesture. {Sub} waited long enough for you to find your breath again."],
-    ["你们分开后，没人去碰卡在床头的手机。{p}把吸顶灯关了，给你递了靠垫。", "After you moved apart, neither reached for the phone wedged by the headboard. {Sub} switched off the overhead light and passed you a cushion."]
-  ],
-  thigh_grind_tease: ["playful",
-    ["{p}贴着你耳边说了一句，声音太轻，你漏听了后半句。等你让{p}重复，两个人都笑了。", "{Sub} spoke so close and quietly you missed the last half. When you asked {obj} to repeat it, you both laughed."],
-    ["椅子往后挪了一点。你按住扶手，{p}先等你坐稳，才把刚才那句说完。", "The chair shifted back a little. You took the armrest and {sub} waited until you were steady to finish the sentence."],
-    ["你先慢下来，{p}也顺势换到你比较舒服的位置。一阵耳语过去，整个过程没有比刚才更急。", "You slowed down, and {sub} shifted to a position that felt better for you. Even with the whispers, nothing felt more rushed."],
-    ["你们停下以后，{p}把手放回自己膝上。那个小声的玩笑过了好一会儿，才突然又把你逗笑。", "After you stopped, {sub} put both hands back in the lap. The quiet joke came back to you a while later and made you laugh again."]
-  ],
-  oil_body_slide: ["quiet",
-    ["油瓶一直往桌沿滑，{p}伸手把它推回去。你们趁那一秒重新找稳了靠近的角度。", "The oil bottle kept slipping toward the edge. {Sub} pushed it back, and you used the moment to find a steadier angle."],
-    ["{p}把手心的温度分给你一些。你放慢呼吸，才发现精油的气味比刚开瓶时淡了。", "{Sub} shared some warmth from the palms. As your breathing slowed, you noticed the scent had faded since the bottle was opened."],
-    ["垫巾被拖出一道折痕。你们先停下来把它拉平，这才不用一直担心脚会打滑。", "The towel bunched into a crease. You stopped to flatten it and no longer had to worry about slipping."],
-    ["收尾的时候{p}用干毛巾擦掉桌沿的油。你把瓶盖拧好，才想起问刚才用的是哪一种香味。", "{Sub} dried the oil off the edge of the table while you closed the bottle. Only then did you think to ask about the scent."]
-  ],
-  edging_denial: ["checkin",
-    ["停得比你以为的早。{p}把手收回，等你亲口说是想继续等，还是到这里。", "The pause came sooner than you’d expected. {Sub} drew back and waited while you chose whether to hold a little longer or stop."],
-    ["你没按约好的节拍回应，{p}便先停下问了一次。你说想换个方式，{p}听完才动。", "You missed the agreed signal, so {sub} stopped to check. You asked for a change, and {sub} listened before moving again."],
-    ["最后那一下停顿过后，你松开拳头。{p}问你刚才哪段太长，留给你时间把感受说完整。", "After the final pause, you unclenched your fist. {Sub} asked which part had gone on too long and gave you time to answer."]
-  ],
+  edging_denial: [
+    ["你们约好，只要还能把对方的名字说完整，就可以继续。第一回很容易，第二回声音已经有点发飘。第三回那阵快感一路顶上来，你只叫出第一个字，身上的触碰便停在最难受的当口。你攥着对方的手腕等了半天，终于能把剩下的字好好说完。对方低头亲了你一下，笑着把你的手松开：“说好了，今晚就欠在这儿。”分开时你还记得那个没能说完的音是什么滋味。", "The rule was that you could keep going while you could still say your partner's whole name. Easy the first time. The second came out unsteady. On the third rise of pleasure you managed just the first syllable and the touch stopped right at the brink. You held a wrist for a long while before the rest of the name came out clearly. Your partner kissed you and gently freed your hand. “As agreed. I'll owe you the rest tonight.” When you parted, you still knew exactly how that unfinished syllable had felt."]
+  ]
 };
 
-// Reactions share a voice by scene type. Each row matches a separate trigger.
-export const encounterReactionProfiles = {
-  quiet: {
-    negotiated: ["「就停在刚才说好的地方。你慢慢来。」", "“We’ll stop where we agreed. Take your time.”"],
-    chatted: ["「刚才你说到一半的事，我还在听。」", "“You were in the middle of telling me something. I’m still listening.”"],
-    guarded: ["「我想静一会儿。你愿意陪我坐着吗？」", "“I’d like a quiet minute. Would you sit with me?”"],
-    bold: ["「舒服的时候，告诉我就好。我想听你自己说。」", "“When it feels right, say so. I’d rather hear it from you.”"]
+// These options assign different roles to the player in different pairings.
+export const pairedEncounterStories = {
+  handjob: {
+    M_F: [["她往手心挤了点润滑，握住你的阴茎，照你刚才在她掌心画的节奏慢慢套弄。头几下你还看着她，拇指擦过龟头下缘那一下，你小腹猛地一紧，腰自己往她手里送了半寸。她被你带得手腕一偏，抬眼时正好撞见你脸红。“这儿？”她问。你握住她的手，把她的拇指带回刚才的位置。她这回没滑过去，指腹在那儿轻轻揉着，掌心仍按原来的快慢一下一下收紧。没过多久你就射在她手心里，手指还扣着她的腕子。她等你缓过那阵颤，才低头看了一眼，轻声笑了：“刚才教我的时候，可没说这儿这么敏感。”", "She squeezed some lube onto her palm, took your cock in her hand and began to stroke it at the pace you had traced for her. You watched her at first. When her thumb brushed the underside of the head, your belly tightened and your hips lifted into her hand. The movement tipped her wrist. She looked up in time to see you blush. “Here?” You took her hand and guided her thumb back. This time she stayed there, rubbing lightly with the pad of her thumb while her fingers kept their steady rhythm. You came into her palm with your hand still curled around her wrist. She waited for the tremor to pass before looking down. “Funny,” she said with a little laugh. “You never mentioned that spot when you were giving me lessons.”"],
+      ["她握着你慢慢套弄，低头时头发老往眼前掉。你伸手替她别到耳后，她顺势把脸贴进你掌心，手上却一点没乱。你本来还腾得出拇指轻轻蹭她的脸，等她掌根贴着龟头下缘推过几回，那只手就只能扶着她了。她感觉到你指尖一紧，保持原来的速度让你射完。你终于松开手，她的头发又落了下来，这回你们都懒得管了。", "She stroked you slowly, her hair falling into her eyes whenever she looked down. You tucked it behind her ear. She leaned into your palm without losing her rhythm. At first you could still brush her cheek with your thumb. A few passes of her palm beneath the head of your cock and all you could do was hold on. Feeling your fingers tighten, she kept the same pace until you came. When you finally let go her hair fell forward again. Neither of you bothered to move it."]],
+    F_M: [["你抹开掌心的润滑，握住他勃起的阴茎。他原本伸手想教你，见你抬眼，便把两手摊回膝上。你拇指擦过系带时，他的拇指也沿着裤缝猛地蹭了一下。你照着他的快慢又揉了一回，他这才发觉自己泄了底，耳朵一下红了。你没取笑他，只把手握得更贴实，直到他在你掌心里一跳一跳地射出来。缓过劲他才低头，两边裤腿都给他自己攥皱了。", "You spread lube across your palm and took his hard cock in your hand. He reached to guide you, caught your eye and laid his hands back on his knees. When your thumb brushed his frenulum his own thumb jerked along his trouser seam. You matched its pace the next time. Realizing he'd given himself away, he went pink to the ears. You didn't tease. You closed your grip more firmly until he came in little pulses into your palm. When he finally looked down he'd crushed both trouser legs in his fists."],
+      ["他靠在床头闭着眼，让你猜他最喜欢哪一下。你换了三次轻重，他那张脸还装得挺像样，倒是搭在床沿的脚跟一下比一下抬得高。你握紧阴茎靠近根部的那截，拇指沿着系带缓缓往上一推，他两只脚一下踩回了地上。“还猜吗？”你问。他摇摇头，睁开眼一直看着你，直到你让他射在掌心里。", "He leaned back with his eyes shut and challenged you to guess his favorite stroke. His face gave nothing away through three changes of pressure, but his heels kept lifting higher off the floor. You closed your fingers nearer the base of his cock and slid your thumb slowly up the frenulum. Both feet planted themselves at once. “Do I keep guessing?” He shook his head, opened his eyes and watched you until he came into your palm."]],
+    M_M: [["你俩握着彼此的阴茎，面对面总撞手肘，他索性挪来跟你并肩坐。头靠着头反倒省了猜：他一屏息，你就知道指腹刚才擦过哪儿让他舒服。你先射出来，肩膀歪在他身上，手还照刚刚摸准的节拍套弄他。他原想腾出纸巾给你擦，手才伸到一半，自己也忍不住射在你手里。两个人看着那张好不容易够到的纸，决定先分一人一半。", "You took each other's cocks in hand. After your elbows knocked twice he moved beside you. Head to head, there was less guessing. Each caught breath told you which pass of your fingertips he'd liked. You came first and leaned on his shoulder, still stroking him at the pace you'd found. He reached over for a tissue for you. Halfway there, he came into your hand too. You looked at the single sheet he'd finally managed to reach and tore it in half to share."],
+      ["他把两根勃起的阴茎并在一起，你的手刚好能从上面握住，他从下面托着。你原想各自顾好各自的，手掌一动，两个人却同时吸了口气。你们只好轮流带，谁觉得快了就覆住对方的手背。最后他先射，温热的精液滑进你们指缝，你又被他握着带了两下，也跟着泄了出来。这回倒真说不清是谁帮了谁。", "He drew your hard cocks together. Your hand fit over them from above while his supported them underneath. You'd meant to see to yourselves, but the first stroke drew a breath from both of you. You took turns leading, laying a palm over the other's hand whenever the pace got too quick. He came first. Warm semen slipped between your fingers, and two more strokes in his grip brought you off as well. It was hard to say who'd helped whom."]]
   },
-  playful: {
-    negotiated: ["「玩笑归玩笑，刚才说好的算数。」", "“Jokes aside, what we agreed still stands.”"],
-    chatted: ["「我还在等你把刚才那句话说完。」", "“I’m still waiting to hear how that sentence ends.”"],
-    guarded: ["「我刚才笑，是因为有点紧张。这样还好吗？」", "“I laughed because I was a little nervous. Are we okay?”"],
-    bold: ["「刚才那一下我差点笑场。你肯定看出来了。」", "“I nearly laughed at that bit. You must’ve noticed.”"]
-  },
-  steady: {
-    negotiated: ["「刚才说好了就按那个来。要改也先问你。」", "“We’ll stick to what we agreed. If that changes, I’ll ask you first.”"],
-    chatted: ["「你刚才还没讲完吧？现在有时间听了。」", "“You hadn’t finished what you were saying. I’ve got time now.”"],
-    guarded: ["「我想确认一下，刚才停顿的那次还合适吗？」", "“Can I check something? Was that pause at the right time for you?”"],
-    bold: ["「你要我慢下来时，我听见了。下次也直接说。」", "“I heard you when you wanted me to slow down. Say it just like that next time.”"]
-  },
-  paired: {
-    negotiated: ["「刚才说好的就到这儿。我们俩都先歇会儿。」", "“This is where we agreed to stop. Let’s both take a break.”"],
-    chatted: ["「你刚才那个话题，我还想接着听。」", "“I’d like to hear the rest of what you were talking about.”"],
-    guarded: ["「我怕没跟上你。刚才那个节奏你还喜欢吗？」", "“I worried I wasn’t keeping up. Did that pace work for you?”"],
-    bold: ["「刚才有一阵，还挺默契的。你也感觉到了吗？」", "“For a while there we were in sync. Did you feel it too?”"]
-  },
-  uneasy: {
-    negotiated: ["「刚才说好的照旧。其他的，坐下来再谈。」", "“What we agreed still stands. We can sit down and talk through the rest.”"],
-    chatted: ["「前面说到的事，我们可以慢慢接上。」", "“We can pick up where we left off, whenever you’re ready.”"],
-    guarded: ["「我有点拿不准刚才那一步。你愿意说说你的感受吗？」", "“I’m not sure how that part felt. Would you tell me how it was for you?”"],
-    bold: ["「先说清楚再往下想。我能听实话。」", "“Let’s be clear about what happened. I can hear the honest version.”"]
-  },
-  outside: {
-    negotiated: ["「先照说好的收尾，等找个安静点的地方再说。」", "“Let’s finish as agreed. We can talk somewhere quieter.”"],
-    chatted: ["「等周围安静一点，你再把刚才那段讲给我听。」", "“Tell me the rest of that story when it’s a little quieter.”"],
-    guarded: ["「这里有点分心。你想不想先换个地方说话？」", "“There’s a lot going on here. Want to talk somewhere else?”"],
-    bold: ["「我去把灯调一下。等你站稳了再走。」", "“I’ll sort out the light. We’ll move once you’re steady.”"]
-  },
-  checkin: {
-    negotiated: ["「就按刚才说好的界线。你的信号一直算数。」", "“We’ll keep the boundary we agreed on. Your signal always counts.”"],
-    chatted: ["「先收好东西。你刚才说到一半的事，我们再聊。」", "“Let’s put everything away first, then finish that conversation.”"],
-    guarded: ["「刚才有几次我没把握。你可以从最想说的那一次讲起。」", "“I wasn’t sure about a few moments. Start with whichever one you most want to talk about.”"],
-    bold: ["「规则听起来复杂，先记一件事就行。你说停，我就停。」", "“The rules can sound complicated. Remember one thing: when you say stop, I stop.”"]
+  fingering: {
+    M_F: [["她把你的右手拨开，偏要你用左手试试。换了不惯用的那边，你只能慢慢来，沾湿的指尖刚探进阴道便抬眼看她。起初她眉间有道细纹，你把指节轻轻往上一勾，那道纹忽然平了，腿也朝你敞开了些。你记住那个角度，等她自己迎回来再轻轻压一次。这一回她闭眼夹紧了你的手指，颤了好一阵才松开。事后你问左右手差在哪儿，她枕着你的手心笑：“这只笨一点，你肯看我。”", "She nudged your right hand aside and asked you to try the left. With your less familiar hand you took it slowly, looking up as your wet fingers slipped into her vagina. There was a crease between her brows. A slight upward curl of your knuckles smoothed it away, and her thighs opened a little further. You remembered the angle and waited for her to meet your hand before pressing there again. Her eyes closed as she clenched around your fingers, trembling before she let go. Later you asked what difference the hand had made. She smiled into your palm. “This one's clumsier. You look at me.”"],
+      ["她仰躺着还不肯把书放下，说等你弄得她读不下去再说。你把两指探进她湿透的阴道，起初她还真翻了一页。你稍稍分开手指，贴着前壁轻轻一勾，她的目光在同一行字上停了好久。书终于扣到一旁时，她腾出来的手直接拉住你：“就刚才翻页以后那个。”你照着做，等她抖完靠回去，书页上还夹着她忘了抽走的书签。", "She lay on her back with her book. She'd put it down, she said, when you made it impossible to read. You slipped two fingers into her wet vagina, and at first she really did turn a page. You spread your fingers slightly and curled them against the front wall. Her gaze stayed on the same line for quite a while. When she finally laid the book aside, her free hand caught yours. “The one you did just after I turned the page.” You repeated it, and she stayed with you through the last shiver, her bookmark forgotten between the pages."]],
+    F_M: [["他一只手扶着你的腰，另一只手的指尖在湿润的阴唇间试了几下，动作轻，手腕却紧得厉害。你握着他绕阴蒂画了个小圆，第一圈由你带，第二圈他就学会了。等你往前迎，他才将一根手指滑进去，拇指仍稳稳守着那个圆。你本来还想提醒他别换地方，快感已经赶在话前头，逼得你攥着他的腕子颤过去。他一直等到你松手才抬头，你喘着说：“最后那圈，记好。”", "One hand steadied your waist as the fingertips of the other moved between your wet labia. His touch was light but his wrist was stiff with nerves. You guided him in a small circle around your clitoris. You led the first one. By the second he'd learned it. As you leaned forward he slipped a finger inside, his thumb keeping the circle steady. You meant to tell him not to move. Pleasure got there first and you trembled through it gripping his wrist. He waited for your hand to open before looking up. “Remember that last circle,” you breathed."],
+      ["你侧躺着把他那只手拉到腿间。他从背后看不见你的脸，起初手指每动两下就要问一句。你索性把他的另一只手放在自己小腹上。指尖在里面轻轻一勾，他掌下的肌肉便收紧。等他找对地方，那阵收缩一波接着一波，他没再开口。你靠着他缓过来才问：“这回知道了？”他摊开还贴在你腹上的手：“比你说得清楚。”", "On your side, you guided his hand between your legs. Behind you, he couldn't see your face and kept asking every couple of strokes. You placed his other palm on your lower belly. Each small curl of his fingers inside drew a contraction beneath that palm. Once he found the spot, one wave followed the next and he stopped asking. Resting against him afterwards you murmured, “Could you tell?” He spread the fingers still touching your belly. “Clearer than words.”"]],
+    F_F: [["她把戒指搁在枕边，一手托住你的腰，一手顺着腿心的湿意慢慢探进去。你原先还撑着床单，等她指腹在里面轻轻一勾，那只手便自己搭上她的手背。你一按，她就停在那里，让你顺着她的指节把舒服的那一点磨实。到你腰背忽地一弓，她托在下面的胳膊也跟着沉了沉，两个人就这样挨着等那阵高潮过去。抽出手后她甩了甩发酸的手腕，你替她揉开，再把那枚细圈套回她指上。", "She set her ring beside the pillow. One hand supported your back while the other followed the wetness between your thighs and slipped inside. You'd been bracing against the sheet. At a small curl of her fingertips your hand found the back of hers instead. When you pressed, she stayed there and let you bear down against her knuckles on the spot you liked. Your back arched and her supporting arm dipped with it. Close like that, you waited for the climax to pass. Afterwards she flexed her sore wrist. You rubbed it for her and slipped the thin ring back on."],
+      ["她跨在你腿边，先让你把两根手指暖在她掌心。等她自己覆下来，湿热的阴道才一点点把你含住。你没急着动，任她扶着你的肩找到喜欢的深浅。到了某一下，她搭在你肩上的指甲忽然陷进去，你顺着那股力气把指腹往上一托。她当即坐稳，再也顾不上装作游刃有余，额头抵着你喘到高潮过去才说：“手先别走。”", "She knelt astride your thigh and warmed two of your fingers in her palm. Then she lowered herself until her wet vagina took them in little by little. You let her find the depth she wanted with a hand on your shoulder. When her nails suddenly pressed into it, you curled your fingertips upward to meet her. She settled there, all pretense of composure gone, forehead against yours until the climax subsided. “Leave your hand there a minute.”"]]
   }
 };
-
-// Additional stage text for the two encounters with scripted progression.
-export const abyssStageCopy = [
-  ["你试着分辨门口的轮廓，眼睛适应后，才看见那道光比刚进来时更窄。", "As your eyes adjusted to the doorway, you noticed the strip of light had narrowed since you entered."],
-  ["屋里有一阵极轻的回声。你数了下间隔，发现它总是比你预期晚一拍。", "A faint echo moved through the room. You counted the interval. It always came a beat later than expected."],
-  ["你用指尖碰了碰门边，木纹还在。能确认这一件事，让你暂时稳住了注意力。", "You touched the doorframe and felt the grain. That one familiar detail was enough to hold your attention."],
-  ["地上分不清光和影，只有空气流动的方向还清楚。你沿着那点凉意抬起头。", "Light and shadow were hard to separate on the floor. You could still feel the draft and turned toward it."],
-  ["眼前那一点暗红退了下去。你用平时说话的音量叫了一声，自己的声音听起来格外近。", "The last bit of red faded. You spoke at your usual volume and heard your own voice startlingly close."],
-  ["你终于听清远处的钟声。它一共响了几下，你没有数完，但已经知道还有声音来自外面。", "You made out a clock in the distance. You didn’t finish counting, but now you knew a sound could still reach you from outside."],
-  ["等门外的凉气漫到脚边，你才把手从门框上拿开。走廊还是原来的走廊。", "You took your hand off the frame when cool air reached your feet. The hallway was still the same hallway."]
-];
-
-export const protocolStageCopy = [
-  ["屏幕边缘亮起一个小点，几秒后又暗下去。房间听起来跟启动前没有两样。", "A dot lit up at the edge of the screen and went dark a few seconds later. The room sounded just as it had before boot."],
-  ["界面提示已经进入下一阶段，你看见进度条在角落停稳。确认键还亮着。", "The interface showed the new stage. The progress bar settled in the corner, and the confirm button stayed lit."],
-  ["面板切到等待状态。你停下来读完两个选项，才把手放回控制区。", "The panel entered standby. You read both options before returning your hand to the controls."],
-  ["显示器恢复至待机画面。少了提示音以后，你终于能听清设备以外的动静。", "The display returned to standby. Without the tones, you could finally hear the room beyond the equipment."]
-];
