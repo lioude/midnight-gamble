@@ -56,6 +56,7 @@ export function Journal({entries, locale, compact = false, onOpen}) {
         jsx.jsx('ol', {className:'ml-5 list-decimal space-y-1 text-xs leading-relaxed text-slate-200', children:
           steps.map((step, index) => jsx.jsxs('li', {children:[
             label(step,locale), step.used ? ' (−' + step.used + ')' : '',
+            ...(step.details ?? []).map((detail,i)=>jsx.jsx("p",{children:detail[locale]},"detail"+i)),
             ...(step.clues ?? []).map((clue, i) => jsx.jsx('blockquote',{className:'ml-1 text-slate-300', children:clue[locale]},i))
           ]},index))
         })

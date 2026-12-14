@@ -8,7 +8,8 @@ function isRun(state) {
     Number.isInteger(state.dayOffset) && state.dayOffset >= 0 &&
     typeof state.dateISO === 'string' && state.items &&
     ['history', 'pendingSignals', 'activeInfections'].every(key => Array.isArray(state[key])) &&
-    ((state.currentPartner === null && state.pendingEndlessCheckup) ||
+    ((state.currentPartner === null && (state.pendingEndlessCheckup ||
+      (state.invitations?.length === 2 && state.invitations.every(item => item?.partner?.personaId && Array.isArray(item.partner.actions))))) ||
       (state.currentPartner && ['actions', 'clues', 'photos'].every(key => Array.isArray(state.currentPartner[key]))));
 }
 
